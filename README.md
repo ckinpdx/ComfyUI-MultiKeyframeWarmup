@@ -74,17 +74,29 @@ Masks are emitted as 3D tensors so they work out-of-the-box with WAN video tools
 
 🛠 Inputs
 Input	Description
+
 image1–image4	Required keyframe inputs
+
 image5–image8	Optional keyframe inputs
+
 num_frames	Length of the output timeline
+
 warmup_frames	Number of ramp frames before each keyframe
+
 spacing_mode	"even" or "manual"
+
 frame_1–frame_8	Manual frame indices (used only in manual mode)
+
 📤 Outputs
+
 Output	Shape	Description
+
 images	[T, C, H, W]	Full timeline: gray + warmups + keyframes
+
 masks	[T, H, W]	Ramped masks aligned with timeline
+
 keyframes	[N, C, H, W]	Only the connected keyframe image batch
+
 📘 Example Use Cases
 
 WAN/HuMo video generation
